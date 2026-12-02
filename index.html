@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Sulbar | Wisata Sulawesi Barat</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#beranda" class="logo">
+                Explore<span>Sulbar.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO / BERANDA -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <p class="subtitle">PESONA TANAH MANDAR</p>
+
+            <h1>Jelajahi Keindahan<br>
+                <span>Sulawesi Barat</span>
+            </h1>
+
+            <p class="hero-description">
+                Temukan keindahan alam, pantai, budaya,
+                dan destinasi wisata menarik di Sulawesi Barat.
+            </p>
+
+            <a href="#destinasi" class="btn">
+                Jelajahi Wisata
+            </a>
+        </div>
+    </section>
+
+    <!-- DESTINASI -->
+    <section class="destinasi" id="destinasi">
+
+        <div class="section-title">
+            <p class="subtitle">DESTINASI PILIHAN</p>
+            <h2>Temukan Tempat Wisata</h2>
+            <p>
+                Berbagai destinasi menarik untuk menemani
+                perjalananmu di Sulawesi Barat.
+            </p>
+        </div>
+
+        <!-- PENCARIAN -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari nama wisata..."
+            >
+
+            <select id="categoryFilter">
+                <option value="semua">Semua Kategori</option>
+                <option value="pantai">Pantai</option>
+                <option value="alam">Wisata Alam</option>
+                <option value="budaya">Wisata Budaya</option>
+            </select>
+        </div>
+
+        <!-- KARTU WISATA -->
+        <div class="destination-container" id="destinationList">
+
+            <!-- Wisata 1 -->
+            <div class="destination-card"
+                data-name="pantai dato majene"
+                data-category="pantai">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                    alt="Pantai">
+
+                <div class="card-content">
+                    <span class="category">Pantai</span>
+
+                    <h3>Pantai Dato</h3>
+
+                    <p>
+                        Majene, Sulawesi Barat.
+                        Menikmati panorama laut dan batu karang.
+                    </p>
+
+                    <a
+                        href="https://www.google.com/maps/search/Pantai+Dato+Majene"
+                        target="_blank"
+                        rel="noopener"
+                        class="detail-link">
+                        Lihat Lokasi →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Wisata 2 -->
+            <div class="destination-card"
+                data-name="pulau karampuang mamuju"
+                data-category="pantai">
+
+                <img
+                    src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80"
+                    alt="Pulau dan laut">
+
+                <div class="card-content">
+                    <span class="category">Pantai</span>
+
+                    <h3>Pulau Karampuang</h3>
+
+                    <p>
+                        Mamuju, Sulawesi Barat.
+                        Pulau dengan panorama laut yang indah.
+                    </p>
+
+                    <a
+                        href="https://www.google.com/maps/search/Pulau+Karampuang+Mamuju"
+                        target="_blank"
+                        rel="noopener"
+                        class="detail-link">
+                        Lihat Lokasi →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Wisata 3 -->
+            <div class="destination-card"
+                data-name="buntu liarra mamasa"
+                data-category="alam">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                    alt="Pegunungan">
+
+                <div class="card-content">
+                    <span class="category">Wisata Alam</span>
+
+                    <h3>Buntu Liarra</h3>
+
+                    <p>
+                        Mamasa, Sulawesi Barat.
+                        Destinasi alam dengan panorama pegunungan.
+                    </p>
+
+                    <a
+                        href="https://www.google.com/maps/search/Buntu+Liarra+Mamasa"
+                        target="_blank"
+                        rel="noopener"
+                        class="detail-link">
+                        Lihat Lokasi →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Wisata 4 -->
+            <div class="destination-card"
+                data-name="pantai manakarra mamuju"
+                data-category="pantai">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80"
+                    alt="Pemandangan pantai">
+
+                <div class="card-content">
+                    <span class="category">Pantai</span>
+
+                    <h3>Pantai Manakarra</h3>
+
+                    <p>
+                        Mamuju, Sulawesi Barat.
+                        Tempat menikmati pemandangan Teluk Mamuju.
+                    </p>
+
+                    <a
+                        href="https://www.google.com/maps/search/Anjungan+Pantai+Manakarra+Mamuju"
+                        target="_blank"
+                        rel="noopener"
+                        class="detail-link">
+                        Lihat Lokasi →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Wisata 5 -->
+            <div class="destination-card"
+                data-name="wisata budaya mamasa"
+                data-category="budaya">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80"
+                    alt="Bangunan tradisional">
+
+                <div class="card-content">
+                    <span class="category">Wisata Budaya</span>
+
+                    <h3>Budaya Mamasa</h3>
+
+                    <p>
+                        Mamasa, Sulawesi Barat.
+                        Mengenal tradisi dan budaya masyarakat lokal.
+                    </p>
+
+                    <a
+                        href="https://www.google.com/maps/search/Wisata+Budaya+Mamasa"
+                        target="_blank"
+                        rel="noopener"
+                        class="detail-link">
+                        Lihat Lokasi →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PESAN JIKA TIDAK DITEMUKAN -->
+        <p id="noResult" class="no-result">
+            Destinasi tidak ditemukan.
+        </p>
+
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+        <div class="about-content">
+            <p class="subtitle">TENTANG EXPLORE SULBAR</p>
+
+            <h2>Mengenal Keindahan<br>Sulawesi Barat</h2>
+
+            <p>
+                Explore Sulbar merupakan website informasi
+                pariwisata yang dibuat untuk memperkenalkan
+                berbagai destinasi wisata di Sulawesi Barat.
+
+                Melalui website ini, pengunjung dapat
+                menemukan informasi wisata alam, pantai,
+                dan budaya secara mudah.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Explore Sulbar.
+            Website Informasi Pariwisata Sulawesi Barat.
+        </p>
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
